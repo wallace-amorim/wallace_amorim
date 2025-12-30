@@ -55,7 +55,6 @@ Atuei inicialmente como Front-end Developer, evoluindo para Full Stack, particip
 
 ## 🌐 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/wallace-lima-amorim-/  
-- 💻 GitHub: https://github.com/wallace-amorim  
 - 📧 Email: amoriimwallace@gmail.com  
 
 
